@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Macho Gym</title>
+    <link rel="stylesheet" href="MachoGym.css">
+    <link rel="stylesheet" href="shop.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>MACHO<span class="logo-accent">GYM</span></h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="abbonamenti.html">ABBONAMENTI</a></li>
+                    <li><a href="shop.html" class="active">SHOP</a></li>
+                    <li><a href="appointment.html">PRENOTA</a></li>
+                    <li><a href="eventi.html">EVENTI ELITE</a></li>
+                    <li><a href="#contatti">CONTATTI</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="shop-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="shop-hero-content">
+                <h1 class="hero-title">VESTI IL RING</h1>
+                <p class="hero-subtitle">Merchandising ufficiale Macho Gym.<br>Qualità da campione. Stile da fighter.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="filter-section">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">TUTTI I PRODOTTI</button>
+                <button class="filter-btn" data-filter="guantoni">GUANTONI</button>
+                <button class="filter-btn" data-filter="abbigliamento">ABBIGLIAMENTO</button>
+                <button class="filter-btn" data-filter="accessori">ACCESSORI</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid">
+                
+                <!-- Prodotto 1 -->
+                <div class="product-card" data-category="guantoni">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1611719353070-68a1a4a6337e?w=600&h=600&fit=crop" alt="Guantoni Pro">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">GUANTONI</span>
+                        <h3 class="product-name">Macho Pro Boxing Gloves</h3>
+                        <p class="product-description">Guantoni professionali in pelle sintetica. Imbottitura multistrato per massima protezione.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€89,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 2 -->
+                <div class="product-card" data-category="guantoni">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1590739225017-e52ba03285fb?w=600&h=600&fit=crop" alt="Guantoni Training">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">GUANTONI</span>
+                        <h3 class="product-name">Training Gloves Red Edition</h3>
+                        <p class="product-description">Perfetti per allenamento quotidiano. Design ergonomico e ventilazione ottimale.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€65,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 3 -->
+                <div class="product-card" data-category="abbigliamento">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=600&fit=crop" alt="T-Shirt Macho">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                        <span class="product-badge">BEST SELLER</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ABBIGLIAMENTO</span>
+                        <h3 class="product-name">Macho Gym Performance Tee</h3>
+                        <p class="product-description">T-shirt tecnica in tessuto traspirante. Logo stampato frontale.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€35,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 4 -->
+                <div class="product-card" data-category="abbigliamento">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=600&fit=crop" alt="Hoodie">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ABBIGLIAMENTO</span>
+                        <h3 class="product-name">Fighter Hoodie Black</h3>
+                        <p class="product-description">Felpa con cappuccio premium. Cotone pesante 400g/m². Logo ricamato.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€65,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 5 -->
+                <div class="product-card" data-category="accessori">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?w=600&h=600&fit=crop" alt="Borraccia">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORI</span>
+                        <h3 class="product-name">Macho Steel Bottle 750ml</h3>
+                        <p class="product-description">Borraccia termica in acciaio inox. Mantiene la temperatura 24h.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€25,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 6 -->
+                <div class="product-card" data-category="accessori">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=600&h=600&fit=crop" alt="Fasciature">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORI</span>
+                        <h3 class="product-name">Hand Wraps Pro 4.5m</h3>
+                        <p class="product-description">Fasciature elastiche professionali. Massima protezione polso e nocche.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€15,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 7 -->
+                <div class="product-card" data-category="abbigliamento">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?w=600&h=600&fit=crop" alt="Shorts">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ABBIGLIAMENTO</span>
+                        <h3 class="product-name">Combat Training Shorts</h3>
+                        <p class="product-description">Pantaloncini tecnici con taglio ergonomico. Massima libertà di movimento.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€45,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prodotto 8 -->
+                <div class="product-card" data-category="accessori">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=600&fit=crop" alt="Gym Bag">
+                        <div class="product-overlay">
+                            <button class="btn-macho btn-quick">AGGIUNGI AL CARRELLO</button>
+                        </div>
+                        <span class="product-badge new">NUOVO</span>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">ACCESSORI</span>
+                        <h3 class="product-name">Fighter Duffle Bag</h3>
+                        <p class="product-description">Borsone capiente con scomparto scarpe. Tessuto impermeabile resistente.</p>
+                        <div class="product-footer">
+                            <span class="product-price">€55,00</span>
+                            <button class="btn-add-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Info Section -->
+    <section class="shop-info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🚚</div>
+                    <h3>SPEDIZIONE GRATUITA</h3>
+                    <p>Ordini superiori a €50. Consegna in 3-5 giorni lavorativi.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">↩️</div>
+                    <h3>RESI GRATUITI</h3>
+                    <p>30 giorni per cambiare idea. Senza domande. Senza costi.</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">✓</div>
+                    <h3>QUALITÀ GARANTITA</h3>
+                    <p>Testato dai nostri coach. Approvato dai nostri fighter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    <p>""L'impossibile non è un dato di fatto, è un'opinione.""</p>
+                    <span>- Muhammad Ali</span>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <h3>MACHO GYM</h3>
+                        <p>Dove si forgia il carattere</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>NAVIGAZIONE</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="abbonamenti.html">Abbonamenti</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="appointment.html">Prenota</a></li>
+                            <li><a href="eventi.html">Eventi Elite</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>CONTATTI</h4>
+                        <ul>
+                            <li>Via delle Piante, 45</li>
+                            <li>Rimini, Emilia-Romagna</li>
+                            <li>Tel: +39 0574 123456</li>
+                            <li>info@machogym.it</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>SOCIAL</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">TikTok</a>
+                            <a href="#" class="social-link">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Macho Gym. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="MachoGym.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>

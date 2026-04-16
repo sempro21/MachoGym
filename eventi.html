@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventi - Macho Gym</title>
+    <link rel="stylesheet" href="MachoGym.css">
+    <link rel="stylesheet" href="eventi.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <script src="MachoGym.js"></script>
+    <script src="eventi.js"></script>
+
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>MACHO<span class="logo-accent">GYM</span></h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="abbonamenti.html">ABBONAMENTI</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="appointment.html">PRENOTA</a></li>
+                    <li><a href="eventi.html" class="active">EVENTI ELITE</a></li>
+                    <li><a href="#contatti">CONTATTI</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="eventi-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="eventi-hero-content">
+                <h1 class="hero-title">EVENTI ELITE</h1>
+                <p class="hero-subtitle">Masterclass esclusive. Ospiti d'eccezione.<br>Tecniche avanzate che fanno la differenza.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prossimi Eventi -->
+    <section class="upcoming-events">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">PROSSIMI EVENTI</h2>
+                <p class="section-subtitle">Esperienze uniche. Posti limitati. Iscrizioni aperte.</p>
+            </div>
+
+            <!-- Evento 1: Diego Lenzi  -->
+            <div class="event-featured">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?w=1200&h=800&fit=crop" alt="Diego Lenzi Close Combat">
+                    <div class="event-label urgent">POSTI LIMITATI</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-meta">
+                        <span class="event-date">📅 28 Maggio 2026</span>
+                        <span class="event-duration">⏱️ 3 ore intensive</span>
+                        <span class="event-spots">👥 Solo 15 posti</span>
+                    </div>
+                    <h2 class="event-title">MASTERCLASS SPARRING SESSION</h2>
+                    <h3 class="event-guest">con DIEGO LENZI</h3>
+                    <p class="event-description">
+                        Sali sul ring per un’esperienza tecnica esclusiva con Diego Lenzi. In questa sessione di sparring assistito e analisi tattica,
+                         avrai l'opportunità unica di studiare i movimenti, il tempismo e 
+                        la rapidità che caratterizzano il pugilato di alto livello. 
+                        Un'occasione irripetibile per testare i tuoi riflessi sotto lo sguardo di un vero peso massimo
+                    </p>
+                    
+                    <div class="event-skills">
+                        <h4>COSA IMPARERAI</h4>
+                        <ul class="skills-list">
+                            <li>✓ Gesti tecnici in ambienti ristretti</li>
+                            <li>✓ Tecniche di disimpegno</li>
+                            <li>✓ Gestione dello stress sotto pressione</li>
+                            <li>✓ Sparring tecnico</li>
+                            <li>✓ Drills di riflessi</li>
+                        </ul>
+                    </div>
+
+                    <div class="event-info-box">
+                        <div class="info-item">
+                            <strong>Livello:</strong> Intermedio - Avanzato
+                        </div>
+                        <div class="info-item">
+                            <strong>Prezzo:</strong> €120 (Membri) | €150 (Non membri)
+                        </div>
+                        <div class="info-item">
+                            <strong>Orario:</strong> 14:00 - 17:00
+                        </div>
+                    </div>
+
+                    <div class="event-cta" id = "contenitore-bottoni">
+                        <button class="iscriviti-ora"  data-event-id= "Diego Lenzi Academy" event-title="SPARRING SESSION" event-guest="Diego Lenzi" event-info-box="€120 (Membri) | €150 (Non membri)   14:00 - 17:00">Iscriviti ora</button>
+                        <p class="urgency-text">⚠️ I posti finiscono in 48h. Non restare fuori dal ring.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Evento 2: Andrea Presti -->
+            <div class="event-featured reverse">
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=1200&h=800&fit=crop" alt="Andrea Presti Boxing">
+                    <div class="event-label">ISCRIZIONI APERTE</div>
+                </div>
+                <div class="event-content">
+                    <div class="event-meta">
+                        <span class="event-date">📅 15 Giugno 2026</span>
+                        <span class="event-duration">⏱️ 4 ore</span>
+                        <span class="event-spots">👥 20 posti disponibili</span>
+                    </div>
+                    <h2 class="event-title">HARD WORKOUT</h2>
+                    <h3 class="event-guest">con ANDREA PRESTI</h3>
+                    <p class="event-description">
+                        Preparati a vivere una sessione di allenamento d'élite con l'icona del bodybuilding italiano, Andrea Presti. Non sarà un semplice workout,
+                         ma un'immersione totale nella filosofia "No Shortcuts". Andrea condividerà le sue tecniche di esecuzione, la gestione dell'intensità e i segreti che lo hanno portato sul palco del Mister Olympia.
+                    </p>
+                    
+                    <div class="event-skills">
+                        <h4>PROGRAMMA</h4>
+                        <ul class="skills-list">
+                            <li>✓ Analisi video: studio dei grandi campioni</li>
+                            <li>✓ Esecuzioni avanzate e angolazioni</li>
+                            <li>✓ Recupero e timing</li>
+                            <li>✓ Consigli sull'alimentazione</li>
+                            <li>✓ Esercizi con feedback personalizzato</li>
+                        </ul>
+                    </div>
+
+                    <div class="event-info-box">
+                        <div class="info-item">
+                            <strong>Livello:</strong> Tutti i livelli
+                        </div>
+                        <div class="info-item">
+                            <strong>Prezzo:</strong> €100 (Membri) | €130 (Non membri)
+                        </div>
+                        <div class="info-item">
+                            <strong>Orario:</strong> 10:00 - 14:00
+                        </div>
+                    </div>
+
+                    <div class="event-cta" id = "contenitore-bottoni">
+                         <button class="iscriviti-ora"  data-event-id="Andrea Presti Workout" event-title="GYM SESSION" event-guest="Andrea Presti" event-info-box="€100 (Membri) | €130 (Non membri)    10:00 - 14:00">Iscriviti ora</button>
+                        <p class="urgency-text">20 posti disponibili. Conferma la tua partecipazione.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <div class="booking-step" id="step3">
+        <button class="btn-back" onclick="goToStep(2)">← INDIETRO</button>
+        <h2 class="step-title">CONFERMA LA TUA PRENOTAZIONE</h2>
+        
+        <div class="confirmation-card">
+            <div class="confirmation-header">
+                <h3>RIEPILOGO PRENOTAZIONE</h3>
+            </div>
+            <div class="confirmation-body">
+                <div class="confirmation-item">
+                    <span class="label">SERVIZIO:</span>
+                    <span class="value" id="confirmService">-</span>
+                </div>
+                <div class="confirmation-item">
+                    <span class="label">DATA:</span>
+                    <span class="value" id="confirmDate">-</span>
+                </div>
+                <div class="confirmation-item">
+                    <span class="label">ORARIO:</span>
+                    <span class="value" id="confirmTime">-</span>
+                </div>
+                <div class="confirmation-item">
+                    <span class="label">DURATA:</span>
+                    <span class="value" id="confirmDuration">-</span>
+                </div>
+            </div>
+            
+            <div class="user-form">
+                <h4>I TUOI DATI</h4>
+                <div class="form-grid">
+                    <input type="text" placeholder="Nome *" required id="userName">
+                    <input type="text" placeholder="Cognome *" required id="userSurname">
+                    <input type="email" placeholder="Email *" required id="userEmail">
+                    <input type="tel" placeholder="Telefono *" required id="userPhone">
+                </div>
+                <textarea placeholder="Note aggiuntive (opzionale)" rows="3" id="userNotes"></textarea>
+            </div>
+
+            <div class="confirmation-footer">
+                <button class="btn-macho btn-large btn-full" id="finalConfirmBtn">CONFERMA PRENOTAZIONE</button>
+                <p class="confirmation-note">Riceverai una email di conferma con tutti i dettagli.</p>
+            </div>
+        </div>
+    </div>
+    <div class="booking-step" id="stepSuccess">
+        <div class="success-card">
+            <div class="success-icon">✓</div>
+            <h2>PRENOTAZIONE CONFERMATA!</h2>
+            <p>Ti abbiamo inviato una email con tutti i dettagli.</p>
+            <p class="success-message">Preparati a sudare. Ti aspettiamo sul ring.</p>
+            <div class="success-actions">
+                <a href="index.html" class="btn-macho">TORNA ALLA HOME</a>
+                <button class="btn-macho btn-outline" onclick="resetBooking()">NUOVA PRENOTAZIONE</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Events -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-card">
+                <h2>NON PERDERE I PROSSIMI EVENTI</h2>
+                <p>Iscriviti alla newsletter e ricevi in anteprima le date delle masterclass esclusive.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="La tua email" required>
+                    <button type="submit" class="btn-macho">ISCRIVITI</button>
+                </form>
+                <p class="newsletter-note">Niente spam. Solo eventi che contano. Puoi disiscriverti quando vuoi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    <p>""L'impossibile non è un dato di fatto, è un'opinione.""</p>
+                    <span>- Muhammad Ali</span>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <h3>MACHO GYM</h3>
+                        <p>Dove si forgia il carattere</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>NAVIGAZIONE</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="abbonamenti.html">Abbonamenti</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="appointment.html">Prenota</a></li>
+                            <li><a href="eventi.html">Eventi Elite</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>CONTATTI</h4>
+                        <ul>
+                            <li>Via delle Piante, 45</li>
+                            <li>Rimini, Emilia-Romagna</li>
+                            <li>Tel: +39 0574 123456</li>
+                            <li>info@machogym.it</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>SOCIAL</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">TikTok</a>
+                            <a href="#" class="social-link">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Macho Gym. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+
+ 
+    
+</body>
+</html>

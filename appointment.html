@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prenota - Macho Gym</title>
+    <link rel="stylesheet" href="MachoGym.css">
+    <link rel="stylesheet" href="appointment.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>MACHO<span class="logo-accent">GYM</span></h1>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="abbonamenti.html">ABBONAMENTI</a></li>
+                    <li><a href="shop.html">SHOP</a></li>
+                    <li><a href="appointment.html" class="active">PRENOTA</a></li>
+                    <li><a href="eventi.html">EVENTI ELITE</a></li>
+                    <li><a href="#contatti">CONTATTI</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="appointment-hero">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="appointment-hero-content">
+                <h1 class="hero-title">RISERVA IL TUO POSTO</h1>
+                <p class="hero-subtitle">3 click. Zero scuse. Massima intensità.</p>
+                <div class="booking-steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <span class="step-text">Scegli Servizio</span>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <span class="step-text">Data & Ora</span>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <span class="step-text">Conferma</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            
+            <!-- Step 1: Selezione Servizio -->
+            <div class="booking-step active" id="step1">
+                <h2 class="step-title">COSA VUOI PRENOTARE?</h2>
+                <div class="services-grid">
+                    
+                    <div class="service-card" data-service="sacco">
+                        <div class="service-icon">🥊</div>
+                        <h3>SACCO LIBERO</h3>
+                        <p>Slot da 60 minuti. Massima autonomia. Zero distrazioni.</p>
+                        <ul class="service-features">
+                            <li>Durata: 60 minuti</li>
+                            <li>Livello: Tutti</li>
+                            <li>Include: Spogliatoio + Docce</li>
+                        </ul>
+                        <button class="btn-macho btn-select">SELEZIONA</button>
+                    </div>
+
+                    <div class="service-card featured" data-service="lezione">
+                        <div class="service-badge">CONSIGLIATO</div>
+                        <div class="service-icon">👊</div>
+                        <h3>LEZIONE TECNICA</h3>
+                        <p>Coach dedicato. Tecnica pura. Progressione garantita.</p>
+                        <ul class="service-features">
+                            <li>Durata: 90 minuti</li>
+                            <li>Livello: Principiante - Avanzato</li>
+                            <li>Coach: Certificato</li>
+                        </ul>
+                        <button class="btn-macho btn-select">SELEZIONA</button>
+                    </div>
+
+                    <div class="service-card" data-service="sparring">
+                        <div class="service-icon">⚡</div>
+                        <h3>SPARRING CONTROLLATO</h3>
+                        <p>Match supervisionato. Intensità reale. Sicurezza massima.</p>
+                        <ul class="service-features">
+                            <li>Durata: 60 minuti (5 round)</li>
+                            <li>Livello: Intermedio - Avanzato</li>
+                            <li>Supervisione: Coach presente</li>
+                        </ul>
+                        <button class="btn-macho btn-select">SELEZIONA</button>
+                    </div>
+
+                    <div class="service-card" data-service="personal">
+                        <div class="service-icon">👑</div>
+                        <h3>PERSONAL TRAINING</h3>
+                        <p>1-to-1. Piano personalizzato. Risultati certi.</p>
+                        <ul class="service-features">
+                            <li>Durata: 60 minuti</li>
+                            <li>Livello: Su misura</li>
+                            <li>Programma: 100% personalizzato</li>
+                        </ul>
+                        <button class="btn-macho btn-select">SELEZIONA</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Step 2: Selezione Data e Ora -->
+            <div class="booking-step" id="step2">
+                <button class="btn-back" onclick="goToStep(1)">← INDIETRO</button>
+                <h2 class="step-title">SCEGLI DATA E ORA</h2>
+                <p class="selected-service-info">Hai selezionato: <strong id="selectedServiceName"></strong></p>
+                
+                <div class="datetime-selector">
+                    <div class="calendar-section">
+                        <h3>SELEZIONA GIORNO</h3>
+                        <div class="calendar">
+                            <div class="calendar-header">
+                                <button class="calendar-nav" id="prevMonth">‹</button>
+                                <span class="calendar-month" id="currentMonth">Aprile 2026</span>
+                                <button class="calendar-nav" id="nextMonth">›</button>
+                            </div>
+                            <div class="calendar-grid" id="calendarGrid">
+                                <!-- Generato dinamicamente da JS -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="timeslot-section">
+                        <h3>SELEZIONA ORARIO</h3>
+                        <p class="timeslot-date">Data selezionata: <strong id="selectedDate">-</strong></p>
+                        <div class="timeslots-grid" id="timeslotsGrid">
+                            <!-- Generato dinamicamente da JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step-actions">
+                    <button class="btn-macho btn-large" id="confirmDateTimeBtn" disabled>CONFERMA E CONTINUA</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Conferma -->
+            <div class="booking-step" id="step3">
+                <button class="btn-back" onclick="goToStep(2)">← INDIETRO</button>
+                <h2 class="step-title">CONFERMA LA TUA PRENOTAZIONE</h2>
+                
+                <div class="confirmation-card">
+                    <div class="confirmation-header">
+                        <h3>RIEPILOGO PRENOTAZIONE</h3>
+                    </div>
+                    <div class="confirmation-body">
+                        <div class="confirmation-item">
+                            <span class="label">SERVIZIO:</span>
+                            <span class="value" id="confirmService">-</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="label">DATA:</span>
+                            <span class="value" id="confirmDate">-</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="label">ORARIO:</span>
+                            <span class="value" id="confirmTime">-</span>
+                        </div>
+                        <div class="confirmation-item">
+                            <span class="label">DURATA:</span>
+                            <span class="value" id="confirmDuration">-</span>
+                        </div>
+                    </div>
+                    
+                    <div class="user-form">
+                        <h4>I TUOI DATI</h4>
+                        <div class="form-grid">
+                            <input type="text" placeholder="Nome *" required id="userName">
+                            <input type="text" placeholder="Cognome *" required id="userSurname">
+                            <input type="email" placeholder="Email *" required id="userEmail">
+                            <input type="tel" placeholder="Telefono *" required id="userPhone">
+                        </div>
+                        <textarea placeholder="Note aggiuntive (opzionale)" rows="3" id="userNotes"></textarea>
+                    </div>
+
+                    <div class="confirmation-footer">
+                        <button class="btn-macho btn-large btn-full" id="finalConfirmBtn">CONFERMA PRENOTAZIONE</button>
+                        <p class="confirmation-note">Riceverai una email di conferma con tutti i dettagli.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Success Message -->
+            <div class="booking-step" id="stepSuccess">
+                <div class="success-card">
+                    <div class="success-icon">✓</div>
+                    <h2>PRENOTAZIONE CONFERMATA!</h2>
+                    <p>Ti abbiamo inviato una email con tutti i dettagli.</p>
+                    <p class="success-message">Preparati a sudare. Ti aspettiamo sul ring.</p>
+                    <div class="success-actions">
+                        <a href="index.html" class="btn-macho">TORNA ALLA HOME</a>
+                        <button class="btn-macho btn-outline" onclick="resetBooking()">NUOVA PRENOTAZIONE</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    <p>""L'impossibile non è un dato di fatto, è un'opinione.""</p>
+                    <span>- Muhammad Ali</span>
+                </div>
+                <div class="footer-divider"></div>
+                <div class="footer-main">
+                    <div class="footer-col">
+                        <h3>MACHO GYM</h3>
+                        <p>Dove si forgia il carattere</p>
+                    </div>
+                    <div class="footer-col">
+                        <h4>NAVIGAZIONE</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="abbonamenti.html">Abbonamenti</a></li>
+                            <li><a href="shop.html">Shop</a></li>
+                            <li><a href="appointment.html">Prenota</a></li>
+                            <li><a href="eventi.html">Eventi Elite</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>CONTATTI</h4>
+                        <ul>
+                            <li>Via delle Piante, 45</li>
+                            <li>Rimini, Emilia-Romagna</li>
+                            <li>Tel: +39 0574 123456</li>
+                            <li>info@machogym.it</li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>SOCIAL</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">TikTok</a>
+                            <a href="#" class="social-link">YouTube</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Macho Gym. Tutti i diritti riservati.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="MachoGym.js"></script>
+    <script src="appointment.js"></script>
+</body>
+</html>
